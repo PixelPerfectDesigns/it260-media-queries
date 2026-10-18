@@ -1,4 +1,9 @@
-# IT 260 Media Queries Project
+<div align="center">
+
+# IT 260 Web Oriented Services
+## Adaptive Images Project
+
+</div>
 
 A responsive web design project demonstrating the use of CSS media queries to create adaptive layouts for different screen sizes.
 
